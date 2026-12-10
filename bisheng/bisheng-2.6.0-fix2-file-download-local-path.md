@@ -449,8 +449,8 @@ Computed with the official FIRST CVSS v3.1 formula: ISS = 1-(1-0.56)(1-0.00)(1-0
 |------|-------|
 | 2026-11-21 | Dynamically verified against v2.6.0-fix2 |
 | 2026-11-25 | Reported privately to the vendor (GitHub Security Advisory GHSA-cmgj-4gp8-282q) |
-| 2026-12-10 | This advisory prepared for publication (vendor's 10-business-day response window expired 2026-12-09 with no response) |
-| TODO | Reported to the vendor (public GitHub issue [#NNN](<issue URL>)) |
+| 2026-12-10 | This advisory published (vendor's 10-business-day response window expired 2026-12-09 with no response) |
+| 2026-12-10 | Reported to the vendor (public GitHub issue [#2951](https://github.com/dataelement/bisheng/issues/2951)) |
 
 ## Credit
 
