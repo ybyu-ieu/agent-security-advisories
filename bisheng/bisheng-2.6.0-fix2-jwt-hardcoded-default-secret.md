@@ -415,8 +415,8 @@ Alternative scoring: if the JWT signing boundary is treated as a separate securi
 | 2026-11-01 | Discovered during an authorization review (static analysis) |
 | 2026-11-19 | Dynamically verified against v2.6.0-fix2 (4/4 control cases; adversarial controls) |
 | 2026-11-23 | Reported privately to the vendor (GitHub Security Advisory GHSA-vh29-6742-5c76) |
-| 2026-12-08 | This advisory prepared for publication (vendor's 10-business-day response window expired 2026-12-07 with no response) |
-| TODO | Reported to the vendor (public GitHub issue [#NNN](<issue URL>)) |
+| 2026-12-08 | This advisory published (vendor's 10-business-day response window expired 2026-12-07 with no response) |
+| 2026-12-10 | Reported to the vendor (public GitHub issue [#2938](https://github.com/dataelement/bisheng/issues/2938)) |
 
 ## Credit
 
