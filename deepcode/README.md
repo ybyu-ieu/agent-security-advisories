@@ -1,6 +1,6 @@
 # DeepCode (HKUDS/DeepCode) security advisories
 
-Advisories for DeepCode, the open agentic coding platform ([HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)). Findings were verified against version 1.2.0 (deployed runtime, FastAPI + uvicorn backend). The affected components are being reported to the vendor privately via GitHub Private Vulnerability Reporting. CVE ID requests are planned via [MITRE CNA-LR](https://mitre.github.io/mitre-cve-roles/).
+Advisories for DeepCode, the open agentic coding platform ([HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)). Findings were verified against version 1.2.0 (deployed runtime, FastAPI + uvicorn backend). The affected components are being reported to the vendor via public GitHub issues in the HKUDS/DeepCode issue tracker. CVE ID requests are planned via [MITRE CNA-LR](https://mitre.github.io/mitre-cve-roles/).
 
 Each advisory is accompanied by an English proof-of-concept script in the same directory.
 
