@@ -66,7 +66,7 @@ Full PoC (English): [deepcode-1.2.0-execute-python-unsandboxed-code-execution-po
 
 - 2026-07-10 — Discovered during a source-level security audit of DeepCode v1.2.0.
 - 2026-12-13 — Confirmed with a dynamic proof-of-concept against a deployed runtime (30 of 30 assertions passed).
-- Public issue to the vendor pending — will be filed in the HKUDS/DeepCode issue tracker; URL to be added after filing.
+- 2026-12-19 — Notified the vendor via public GitHub issue #428 (https://github.com/HKUDS/DeepCode/issues/428).
 - CVE ID request planned via MITRE.
 
 ## Credit

@@ -68,7 +68,7 @@ Full PoC (English): [deepcode-1.2.0-new-ui-backend-unauthenticated-api-poc.py](d
 
 - 2026-07-10 — Discovered during a source-level security audit of DeepCode v1.2.0.
 - 2026-12-13 — Confirmed with a dynamic proof-of-concept against a deployed instance (28 of 28 assertions passed).
-- Public issue to the vendor pending — will be filed in the HKUDS/DeepCode issue tracker; URL to be added after filing.
+- 2026-12-19 — Notified the vendor via public GitHub issue #425 (https://github.com/HKUDS/DeepCode/issues/425).
 - CVE ID request planned via MITRE.
 
 ## Credit
