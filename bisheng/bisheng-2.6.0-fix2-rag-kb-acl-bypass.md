@@ -332,6 +332,7 @@ Computed with the official FIRST CVSS v3.1 formula: ISS = 1-(1-0.56)(1-0.00)(1-0
 | 2026-11-25 | Reported privately to the vendor (GitHub Security Advisory GHSA-pj9c-46qq-34m7) |
 | 2026-12-10 | This advisory published (vendor's 10-business-day response window expired 2026-12-09 with no response) |
 | 2026-12-10 | Reported to the vendor (public GitHub issue [#2952](https://github.com/dataelement/bisheng/issues/2952)) |
+| 2026-12-19 | Requested a CVE ID via the MITRE CNA-LR portal (pending assignment) |
 
 ## Credit
 
